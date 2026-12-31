@@ -206,6 +206,78 @@
  }
 }
 
+
+/* FINAL PHOTO LAYOUT FIX — large frames, full image visible */
+@media (min-width: 700px) {
+  .scene:nth-of-type(2) .content { width:min(1450px,96vw); }
+  .scene:nth-of-type(2) .headline { margin:0 0 8px; font-size:clamp(34px,5vw,62px); }
+  .scene:nth-of-type(2) .photo-gallery {
+    width:min(1320px,94vw); max-height:51vh; overflow-y:auto;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-auto-rows:clamp(190px,24vh,250px);
+    gap:16px; padding:16px; margin:12px auto;
+    scrollbar-width:thin; scrollbar-color:#e9bd86 #21152f;
+  }
+  .scene:nth-of-type(2) .photo-card,
+  .scene:nth-of-type(2) .photo-card.main-photo,
+  .scene:nth-of-type(2) .photo-card:nth-child(2),
+  .scene:nth-of-type(2) .photo-card:nth-child(3),
+  .scene:nth-of-type(2) .photo-card:nth-child(4) {
+    grid-column:span 1; grid-row:span 1; min-height:0;
+  }
+  .scene:nth-of-type(2) .photo-card img {
+    object-fit:contain; background:#100d20; padding:2px;
+  }
+  .scene:nth-of-type(2) .photo-card figcaption {
+    font-size:clamp(16px,1.5vw,21px); padding:22px 8px 8px;
+  }
+  .scene:nth-of-type(4) .memory-strip,
+  .scene:nth-of-type(6) .memory-strip,
+  .scene:nth-of-type(7) .memory-strip,
+  .scene:nth-of-type(8) .memory-strip {
+    width:min(1180px,92vw); max-width:1180px; min-height:0;
+    height:clamp(230px,34vh,310px); padding:30px 24px 20px;
+    gap:22px;
+  }
+  .scene:nth-of-type(4) .memory-strip img,
+  .scene:nth-of-type(6) .memory-strip img,
+  .scene:nth-of-type(7) .memory-strip img,
+  .scene:nth-of-type(8) .memory-strip img {
+    width:31%; height:clamp(185px,27vh,250px);
+    object-fit:contain; background:#100d20; padding:7px 7px 27px;
+  }
+}
+@media (max-width:699px) {
+  .scene:nth-of-type(2) .content { width:96vw; }
+  .scene:nth-of-type(2) .photo-gallery {
+    width:94vw; max-height:48vh; overflow-y:auto;
+    grid-template-columns:1fr; grid-auto-rows:clamp(190px,27vh,245px);
+    gap:12px; padding:10px; margin:10px auto;
+  }
+  .scene:nth-of-type(2) .photo-card,
+  .scene:nth-of-type(2) .photo-card.main-photo,
+  .scene:nth-of-type(2) .photo-card:nth-child(2),
+  .scene:nth-of-type(2) .photo-card:nth-child(3),
+  .scene:nth-of-type(2) .photo-card:nth-child(4) {
+    grid-column:span 1; grid-row:span 1;
+  }
+  .scene:nth-of-type(2) .photo-card img { object-fit:contain; background:#100d20; }
+  .scene:nth-of-type(4) .memory-strip,
+  .scene:nth-of-type(6) .memory-strip,
+  .scene:nth-of-type(7) .memory-strip,
+  .scene:nth-of-type(8) .memory-strip {
+    width:94vw; height:clamp(150px,22vh,205px); min-height:0;
+    padding:24px 7px 14px; gap:5px;
+  }
+  .scene:nth-of-type(4) .memory-strip img,
+  .scene:nth-of-type(6) .memory-strip img,
+  .scene:nth-of-type(7) .memory-strip img,
+  .scene:nth-of-type(8) .memory-strip img {
+    width:32%; height:clamp(112px,17vh,155px);
+    object-fit:contain; background:#100d20; padding:4px 4px 19px;
+  }
+}
+
 </style></head><body><main class="app"><div class="sky"><div class="stars"></div></div><div class="ocean"></div><div class="palms">🌴</div><div class="palms right">🌴</div><div class="progress" id="progress"></div><header class="hud"><div class="brand">✦ PARAM & ISHA · LOVE ISLAND</div><div class="count" id="count">01 / 08</div></header>
 <section class="scene active"><div class="content"><div class="kicker">A private island, made for two</div><h1 class="headline">Welcome to<br><span class="script">Our Love Island</span></h1><div class="gate"><div class="welcome">Tonight's most beautiful destination</div><div class="coupleNames">Param <span class="gold">♡</span> Isha</div></div><div class="path"></div><p class="sub">Jahan har raasta tum tak aata hai… aur har pal ek nayi yaad ban jaata hai.</p><div class="duo"><div class="person boy"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div><div class="heart">♥</div><div class="person girl"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div></div></div></section>
 <section class="scene"><div class="content"><div class="kicker">Stop 01 · our favourite memory</div><h2 class="headline">A little gallery<br><span class="script">full of us</span></h2><div class="photo-gallery"><figure class="photo-card main-photo"><img src="./photo01.jpg" alt="Param and Isha together"><figcaption>My favourite picture is us ♡</figcaption></figure><figure class="photo-card"><img src="./photo02.jpg" alt="A special memory"><figcaption>Our little moments</figcaption></figure><figure class="photo-card"><img src="./photo03.jpg" alt="A lovely memory"><figcaption>Always you</figcaption></figure><figure class="photo-card"><img src="./photo04.jpg" alt="A happy memory"><figcaption>My happy place</figcaption></figure><figure class="photo-card"><img src="./photo05.png" alt="A precious memory"><figcaption>Just us</figcaption></figure><figure class="photo-card"><img src="./photo06.jpg" alt="A beautiful memory"><figcaption>My favourite person</figcaption></figure><figure class="photo-card"><img src="./photo07.jpg" alt="A sweet memory"><figcaption>Every moment</figcaption></figure><figure class="photo-card"><img src="./photo08.jpg" alt="A memory together"><figcaption>With you</figcaption></figure><figure class="photo-card"><img src="./photo09.jpg" alt="A happy moment"><figcaption>Always smiling</figcaption></figure><figure class="photo-card"><img src="./photo10.jpg" alt="Our memory"><figcaption>Forever ♡</figcaption></figure></div><p class="sub">Kuch tasveerein sirf photos nahi hoti… woh dil ke sabse pyaare pal sambhaal kar rakhti hain.</p></div></section>
