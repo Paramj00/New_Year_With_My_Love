@@ -22,6 +22,81 @@
 .memory-strip img:nth-child(3){transform:rotate(2deg)}
 .memory-strip img:hover{transform:translateY(-8px) rotate(0) scale(1.04)}
 @media(max-width:520px){.photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(82px,12vh,112px);gap:7px;padding:8px;margin:12px auto}.photo-card.main-photo{grid-column:span 2;grid-row:span 2}.photo-card:nth-child(2),.photo-card:nth-child(3),.photo-card:nth-child(4){grid-column:span 1}.memory-strip{gap:6px;padding:7px}.memory-strip img{height:clamp(78px,13vh,110px)}}
+
+/* Premium keepsake-photo treatment for every three-photo scene */
+.memory-strip{
+  width:min(760px,92vw);max-width:760px;min-height:clamp(155px,24vh,215px);
+  margin:22px auto 16px;padding:28px 24px 18px;display:flex;
+  justify-content:center;align-items:center;gap:clamp(9px,2vw,20px);
+  position:relative;isolation:isolate;border:1px solid #f8dba9;
+  border-radius:24px;
+  background:radial-gradient(ellipse at 50% 0%,#f6c87922,transparent 65%),linear-gradient(135deg,#fff5df20,#26143bdc 55%,#090d29ed);
+  box-shadow:0 25px 60px #000b,inset 0 1px 0 #fff8,0 0 34px #e9b96c30;
+  backdrop-filter:blur(12px)
+}
+.memory-strip:before{
+  content:"✦  OUR LITTLE FOREVER  ✦";position:absolute;top:8px;left:50%;
+  transform:translateX(-50%);padding:4px 14px;border:1px solid #e9c58b99;
+  border-radius:30px;background:#170f2df2;color:#ffe6bd;
+  font:600 8px Outfit,sans-serif;letter-spacing:.22em;white-space:nowrap;
+  box-shadow:0 3px 12px #0007
+}
+.memory-strip:after{
+  content:"♡";position:absolute;right:13px;bottom:5px;color:#ffb6d9;
+  font:24px 'Great Vibes';text-shadow:0 0 12px #ff8acb99
+}
+.memory-strip img{
+  display:block;position:relative;width:30%;height:clamp(105px,17vh,158px);
+  min-width:0;object-fit:cover;padding:6px 6px 24px;margin:8px -3px 0;
+  border:1px solid #f7d9a5;border-radius:5px;
+  background:linear-gradient(145deg,#fff8e8,#e7c28f 55%,#b57a69);
+  box-shadow:0 16px 30px #000b,0 0 0 3px #52304d,0 0 0 4px #e8bd8055,inset 0 1px 0 #fff;
+  filter:saturate(1.12) contrast(1.04);
+  transition:transform .55s cubic-bezier(.2,.8,.2,1),filter .4s,box-shadow .4s
+}
+.memory-strip img:nth-child(1){transform:translateY(8px) rotate(-8deg)}
+.memory-strip img:nth-child(2){z-index:2;transform:translateY(-5px) rotate(0) scale(1.09)}
+.memory-strip img:nth-child(3){transform:translateY(8px) rotate(8deg)}
+.memory-strip img:hover{
+  z-index:5;transform:translateY(-12px) rotate(0) scale(1.13);
+  filter:saturate(1.25) contrast(1.04);
+  box-shadow:0 23px 42px #000d,0 0 24px #ffd99a99,0 0 0 3px #52304d,0 0 0 4px #e8bd8055
+}
+.photo-gallery{
+  width:min(900px,94vw);margin:24px auto 14px;padding:19px;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  grid-auto-rows:clamp(78px,11vh,118px);gap:13px;
+  border:1px solid #f4d29a;border-radius:25px;
+  background:radial-gradient(ellipse at 50% 0%,#f6c87920,transparent 65%),linear-gradient(145deg,#fff0d51c,#1b1038e8 65%,#080b24f2);
+  box-shadow:0 25px 65px #000b,inset 0 1px 0 #fff6,0 0 35px #e8b96b29;
+  backdrop-filter:blur(10px)
+}
+.photo-card{
+  padding:6px 6px 25px;border:1px solid #f8dba7;border-radius:5px;
+  background:linear-gradient(145deg,#fff8e8,#e7c28f 55%,#b57a69);
+  box-shadow:0 14px 28px #000b,0 0 0 3px #382347,0 0 0 4px #e8bd8055;
+  transform:rotate(var(--tilt,0deg));transition:transform .5s ease,box-shadow .5s ease
+}
+.photo-card:nth-child(3n){--tilt:1.5deg}
+.photo-card:nth-child(3n+2){--tilt:-1.5deg}
+.photo-card img{border-radius:2px;filter:saturate(1.12) contrast(1.03)}
+.photo-card:after{inset:6px 6px 25px;border:1px solid #fff9;border-radius:2px}
+.photo-card figcaption{
+  bottom:3px;left:6px;right:6px;padding:3px 3px 4px;
+  background:none;color:#503047;text-shadow:none;
+  font:clamp(14px,1.7vw,20px) 'Great Vibes'
+}
+.photo-card:hover{transform:translateY(-7px) rotate(0) scale(1.035);z-index:4;box-shadow:0 22px 38px #000c,0 0 22px #ffd28a77}
+@media(max-width:520px){
+ .memory-strip{width:92vw;min-height:135px;padding:23px 10px 14px;gap:6px;border-radius:18px}
+ .memory-strip img{height:clamp(82px,13vh,112px);padding:4px 4px 19px;margin:7px -3px 0}
+ .memory-strip:before{font-size:7px;top:5px}
+ .photo-gallery{padding:12px 9px;gap:8px;border-radius:18px}
+ .photo-card{padding:4px 4px 20px}
+ .photo-card:after{inset:4px 4px 20px}
+ .photo-card figcaption{left:4px;right:4px;font-size:14px}
+}
+
 </style></head><body><main class="app"><div class="sky"><div class="stars"></div></div><div class="ocean"></div><div class="palms">🌴</div><div class="palms right">🌴</div><div class="progress" id="progress"></div><header class="hud"><div class="brand">✦ PARAM & ISHA · LOVE ISLAND</div><div class="count" id="count">01 / 08</div></header>
 <section class="scene active"><div class="content"><div class="kicker">A private island, made for two</div><h1 class="headline">Welcome to<br><span class="script">Our Love Island</span></h1><div class="gate"><div class="welcome">Tonight's most beautiful destination</div><div class="coupleNames">Param <span class="gold">♡</span> Isha</div></div><div class="path"></div><p class="sub">Jahan har raasta tum tak aata hai… aur har pal ek nayi yaad ban jaata hai.</p><div class="duo"><div class="person boy"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div><div class="heart">♥</div><div class="person girl"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div></div></div></section>
 <section class="scene"><div class="content"><div class="kicker">Stop 01 · our favourite memory</div><h2 class="headline">A little gallery<br><span class="script">full of us</span></h2><div class="photo-gallery"><figure class="photo-card main-photo"><img src="./photo01.jpg" alt="Param and Isha together"><figcaption>My favourite picture is us ♡</figcaption></figure><figure class="photo-card"><img src="./photo02.jpg" alt="A special memory"><figcaption>Our little moments</figcaption></figure><figure class="photo-card"><img src="./photo03.jpg" alt="A lovely memory"><figcaption>Always you</figcaption></figure><figure class="photo-card"><img src="./photo04.jpg" alt="A happy memory"><figcaption>My happy place</figcaption></figure><figure class="photo-card"><img src="./photo05.png" alt="A precious memory"><figcaption>Just us</figcaption></figure><figure class="photo-card"><img src="./photo06.jpg" alt="A beautiful memory"><figcaption>My favourite person</figcaption></figure><figure class="photo-card"><img src="./photo07.jpg" alt="A sweet memory"><figcaption>Every moment</figcaption></figure><figure class="photo-card"><img src="./photo08.jpg" alt="A memory together"><figcaption>With you</figcaption></figure><figure class="photo-card"><img src="./photo09.jpg" alt="A happy moment"><figcaption>Always smiling</figcaption></figure><figure class="photo-card"><img src="./photo10.jpg" alt="Our memory"><figcaption>Forever ♡</figcaption></figure></div><p class="sub">Kuch tasveerein sirf photos nahi hoti… woh dil ke sabse pyaare pal sambhaal kar rakhti hain.</p></div></section>
