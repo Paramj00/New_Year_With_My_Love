@@ -336,6 +336,30 @@
  .scene-memory .headline{font-size:clamp(32px,8vw,48px)}
 }
 
+
+/* GLOBAL PHOTO CLEANUP: remove black letterboxing from every photo in every scene */
+.photo-gallery .photo-card{
+  background:linear-gradient(145deg,#fff8e8,#e7c28f 55%,#b57a69)!important;
+  padding:5px 5px 25px!important;
+}
+.photo-gallery .photo-card img{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;object-position:center!important;
+  background:transparent!important;padding:0!important;
+  border:0!important;border-radius:2px!important;
+}
+.memory-strip img{
+  display:block!important;object-fit:cover!important;
+  object-position:center!important;background:transparent!important;
+  padding:5px 5px 23px!important;
+}
+.photo-gallery .photo-card:after{background:transparent!important}
+@media(max-width:700px){
+ .photo-gallery .photo-card{padding:4px 4px 20px!important}
+ .photo-gallery .photo-card img{padding:0!important}
+ .memory-strip img{padding:4px 4px 19px!important}
+}
+
 </style></head><body><main class="app"><div class="sky"><div class="stars"></div></div><div class="ocean"></div><div class="palms">🌴</div><div class="palms right">🌴</div><div class="progress" id="progress"></div><header class="hud"><div class="brand">✦ PARAM & ISHA · LOVE ISLAND</div><div class="count" id="count">01 / 08</div></header>
 <section class="scene active"><div class="content"><div class="kicker">A private island, made for two</div><h1 class="headline">Welcome to<br><span class="script">Our Love Island</span></h1><div class="gate"><div class="welcome">Tonight's most beautiful destination</div><div class="coupleNames">Param <span class="gold">♡</span> Isha</div></div><div class="path"></div><p class="sub">Jahan har raasta tum tak aata hai… aur har pal ek nayi yaad ban jaata hai.</p><div class="duo"><div class="person boy"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div><div class="heart">♥</div><div class="person girl"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div></div></div></section>
 <section class="scene"><div class="content"><div class="kicker">Stop 01 · our favourite memory</div><h2 class="headline">A little gallery<br><span class="script">full of us</span></h2><div class="photo-gallery"><figure class="photo-card main-photo"><img src="./photo01.jpg" alt="Param and Isha together"><figcaption>My favourite picture is us ♡</figcaption></figure><figure class="photo-card"><img src="./photo02.jpg" alt="A special memory"><figcaption>Our little moments</figcaption></figure><figure class="photo-card"><img src="./photo03.jpg" alt="A lovely memory"><figcaption>Always you</figcaption></figure><figure class="photo-card"><img src="./photo04.jpg" alt="A happy memory"><figcaption>My happy place</figcaption></figure><figure class="photo-card"><img src="./photo05.png" alt="A precious memory"><figcaption>Just us</figcaption></figure><figure class="photo-card"><img src="./photo06.jpg" alt="A beautiful memory"><figcaption>My favourite person</figcaption></figure><figure class="photo-card"><img src="./photo07.jpg" alt="A sweet memory"><figcaption>Every moment</figcaption></figure><figure class="photo-card"><img src="./photo08.jpg" alt="A memory together"><figcaption>With you</figcaption></figure><figure class="photo-card"><img src="./photo09.jpg" alt="A happy moment"><figcaption>Always smiling</figcaption></figure><figure class="photo-card"><img src="./photo10.jpg" alt="Our memory"><figcaption>Forever ♡</figcaption></figure></div><p class="sub">Kuch tasveerein sirf photos nahi hoti… woh dil ke sabse pyaare pal sambhaal kar rakhti hain.</p></div></section>
