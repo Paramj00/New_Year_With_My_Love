@@ -278,6 +278,64 @@
   }
 }
 
+
+/* COMPLETE RESPONSIVE PHOTO FIX — applies to every photo scene */
+.scene-gallery .content,
+.scene-memory .content{width:min(1240px,96vw);max-width:1240px}
+.scene-gallery .headline{font-size:clamp(34px,5vw,64px);margin:4px 0 8px}
+.scene-gallery .photo-gallery{
+  width:min(1180px,94vw);max-height:48vh;overflow-y:auto;overflow-x:hidden;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-auto-rows:clamp(170px,22vh,225px);gap:14px;
+  padding:16px;margin:10px auto 8px;align-content:start;
+  scrollbar-width:thin;scrollbar-color:#e9bd86 #21152f;
+}
+.scene-gallery .photo-card,
+.scene-gallery .photo-card.main-photo{
+  grid-column:span 1!important;grid-row:span 1!important;
+  min-height:0;transform:none;animation:none!important;
+}
+.scene-gallery .photo-card img{
+  width:100%;height:100%;object-fit:contain!important;
+  object-position:center;background:#100d20;padding:3px;
+}
+.scene-gallery .photo-card figcaption{
+  font-size:clamp(15px,1.4vw,20px);padding:20px 7px 7px;
+}
+.scene-memory .memory-strip{
+  width:min(1120px,92vw);max-width:1120px;
+  height:clamp(205px,29vh,270px);min-height:0;
+  margin:16px auto 12px;padding:27px 20px 18px;
+  display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,24px);
+}
+.scene-memory .memory-strip img{
+  flex:1 1 0;width:calc((100% - 48px)/3);max-width:340px;
+  height:clamp(155px,23vh,220px);min-width:0;
+  object-fit:contain!important;object-position:center;
+  background:#100d20;padding:7px 7px 25px;
+  animation:none!important;transform:none!important;
+}
+.scene-memory .memory-strip img:hover{
+  transform:translateY(-5px) scale(1.02)!important;
+}
+.scene-memory .sub{max-width:850px;margin:8px auto;font-size:clamp(13px,1.8vw,17px)}
+@media(max-width:700px){
+ .scene-gallery .content,.scene-memory .content{width:96vw}
+ .scene-gallery .photo-gallery{
+   width:94vw;max-height:48vh;grid-template-columns:1fr;
+   grid-auto-rows:clamp(190px,26vh,245px);gap:10px;padding:10px;
+ }
+ .scene-gallery .photo-card,
+ .scene-gallery .photo-card.main-photo{grid-column:span 1!important;grid-row:span 1!important}
+ .scene-memory .memory-strip{
+   width:94vw;height:clamp(155px,23vh,205px);padding:23px 8px 13px;gap:6px;
+ }
+ .scene-memory .memory-strip img{
+   width:32%;height:clamp(115px,17vh,155px);padding:4px 4px 19px;
+ }
+ .scene-memory .headline{font-size:clamp(32px,8vw,48px)}
+}
+
 </style></head><body><main class="app"><div class="sky"><div class="stars"></div></div><div class="ocean"></div><div class="palms">🌴</div><div class="palms right">🌴</div><div class="progress" id="progress"></div><header class="hud"><div class="brand">✦ PARAM & ISHA · LOVE ISLAND</div><div class="count" id="count">01 / 08</div></header>
 <section class="scene active"><div class="content"><div class="kicker">A private island, made for two</div><h1 class="headline">Welcome to<br><span class="script">Our Love Island</span></h1><div class="gate"><div class="welcome">Tonight's most beautiful destination</div><div class="coupleNames">Param <span class="gold">♡</span> Isha</div></div><div class="path"></div><p class="sub">Jahan har raasta tum tak aata hai… aur har pal ek nayi yaad ban jaata hai.</p><div class="duo"><div class="person boy"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div><div class="heart">♥</div><div class="person girl"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div></div></div></section>
 <section class="scene"><div class="content"><div class="kicker">Stop 01 · our favourite memory</div><h2 class="headline">A little gallery<br><span class="script">full of us</span></h2><div class="photo-gallery"><figure class="photo-card main-photo"><img src="./photo01.jpg" alt="Param and Isha together"><figcaption>My favourite picture is us ♡</figcaption></figure><figure class="photo-card"><img src="./photo02.jpg" alt="A special memory"><figcaption>Our little moments</figcaption></figure><figure class="photo-card"><img src="./photo03.jpg" alt="A lovely memory"><figcaption>Always you</figcaption></figure><figure class="photo-card"><img src="./photo04.jpg" alt="A happy memory"><figcaption>My happy place</figcaption></figure><figure class="photo-card"><img src="./photo05.png" alt="A precious memory"><figcaption>Just us</figcaption></figure><figure class="photo-card"><img src="./photo06.jpg" alt="A beautiful memory"><figcaption>My favourite person</figcaption></figure><figure class="photo-card"><img src="./photo07.jpg" alt="A sweet memory"><figcaption>Every moment</figcaption></figure><figure class="photo-card"><img src="./photo08.jpg" alt="A memory together"><figcaption>With you</figcaption></figure><figure class="photo-card"><img src="./photo09.jpg" alt="A happy moment"><figcaption>Always smiling</figcaption></figure><figure class="photo-card"><img src="./photo10.jpg" alt="Our memory"><figcaption>Forever ♡</figcaption></figure></div><p class="sub">Kuch tasveerein sirf photos nahi hoti… woh dil ke sabse pyaare pal sambhaal kar rakhti hain.</p></div></section>
@@ -290,6 +348,7 @@
 <div class="intro" id="intro"><div class="introbox"><div class="kicker">12:00 AM · a little surprise for you</div><div class="script">Isha, come with me…</div><h1 class="headline">I made a place<br>just for us.</h1><p>Ek secret island hai, jahan aaj ki raat sirf humari hai. Ready to step inside?</p><button class="btn" id="enter">♡ Enter our island</button><div class="hint">BEST EXPERIENCED WITH SOUND ON</div></div></div>
 <div class="controls"><button class="ctrl" id="pause">Ⅱ Pause</button><button class="ctrl" id="sound">♫ Sound off</button><button class="ctrl" id="skip">Next scene →</button></div><audio id="song" preload="auto" playsinline loop><source src="https://raw.githubusercontent.com/Paramj00/New_Year_With_My_Love/main/music/dekha%20hai%20tere%20naino%20Ringtone%20(MobilesRingtones.com).mp3" type="audio/mpeg"></audio></main>
 <script>
+document.querySelectorAll('.scene').forEach((scene,i)=>{if(i===1)scene.classList.add('scene-gallery');if([2,4,5,6,7].includes(i))scene.classList.add('scene-memory');});
 const scenes=[...document.querySelectorAll('.scene')],intro=document.getElementById('intro'),count=document.getElementById('count'),progress=document.getElementById('progress'),pauseBtn=document.getElementById('pause'),soundBtn=document.getElementById('sound'),audio=document.getElementById('song');let index=0,timer=null,playing=false,sound=false;const duration=9500;
 function show(n){index=Math.max(0,Math.min(n,scenes.length-1));scenes.forEach((s,i)=>s.classList.toggle('active',i===index));count.textContent=String(index+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0');progress.style.width=((index+1)/scenes.length*100)+'%';}
 function stop(){clearInterval(timer);timer=null;playing=false;pauseBtn.textContent='▶ Play';}
