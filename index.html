@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b2b">
+<title>Isha ❤️ Param — Our Little Paradise</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+:root{--gold:#f5d58a;--cream:#fff6e8;--navy:#071b2b;--pink:#ff9db8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--cream);font-family:Montserrat, sans-serif;overflow-x:hidden}
+section{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;padding:70px 22px;text-align:center;overflow:hidden}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500;margin:0 0 16px}h1{font-size:clamp(3.3rem,10vw,7.5rem)}h2{font-size:clamp(2.5rem,7vw,4.5rem);color:var(--gold)}
+p{line-height:1.8;max-width:720px;margin:12px auto;color:#f9eede}.script{font-family:'Great Vibes',cursive;color:var(--pink)}
+.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#f6d991,#b77d3c);color:#17202b;padding:14px 26px;border-radius:40px;font-weight:600;letter-spacing:.04em;cursor:pointer;margin:12px 6px;box-shadow:0 8px 30px #0005}
+.btn.ghost{background:#ffffff12;color:var(--cream);border-color:#ffffff70}
+.hero{background:linear-gradient(#03152255,#031522aa),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after,.room:before,.sea:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#061827bb,transparent 65%);pointer-events:none}
+.hero-content{position:relative;z-index:1}.eyebrow{letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+.nameplate{display:inline-block;border:1px solid #f5d58a99;padding:14px 28px;margin:15px;border-radius:5px;background:#06182788;font-family:'Cormorant Garamond',serif;font-size:clamp(1.4rem,4vw,2rem)}
+.scroll{position:absolute;bottom:22px;left:0;right:0;font-size:.7rem;letter-spacing:.2em;color:#fff9}
+.room{background:radial-gradient(ellipse at 50% 15%,#795a55,#241d2c 58%,#081a28);flex-direction:column}
+.room:before{background:linear-gradient(90deg,#100c18aa,transparent 25%,transparent 75%,#100c18aa)}
+.gallery{position:relative;z-index:1;width:min(1050px,100%);display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:35px auto}
+.frame{background:#fff8ed;padding:9px 9px 34px;box-shadow:0 14px 28px #0008;transform:rotate(var(--tilt));transition:.3s;position:relative}
+.frame:nth-child(2n){--tilt:2deg}.frame:nth-child(2n+1){--tilt:-2deg}.frame:hover{transform:rotate(0) translateY(-7px) scale(1.03)}
+.frame img{width:100%;height:180px;object-fit:cover;display:block;background:#d9c7b0}.frame span{position:absolute;bottom:8px;left:0;right:0;color:#46352b;font-family:'Great Vibes',cursive;font-size:1.35rem}
+.room-note{position:relative;z-index:1}
+.music{background:linear-gradient(#071b2bd9,#071b2bdd),url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1800&q=80') center/cover;flex-direction:column}
+.tv{width:min(650px,95%);background:#111;border:12px solid #252525;border-radius:14px;padding:12px;box-shadow:0 0 55px #ffb45c55}
+.tv-screen{aspect-ratio:16/9;background:radial-gradient(circle,#523a2c,#100d16);display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid #555}
+.tv-screen .song{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,5vw,3rem);color:var(--gold)}
+audio{width:min(440px,90%);margin:22px auto;display:block}
+.letter{background:linear-gradient(135deg,#172c3b,#4a2d3d);flex-direction:column}
+.paper{background:#fff3dc;color:#4b3430;padding:clamp(25px,6vw,60px);width:min(760px,100%);box-shadow:0 18px 55px #0008;transform:rotate(-1deg);text-align:left;border:8px double #c49a60}
+.paper h2{color:#8b4e55;text-align:center;font-family:'Great Vibes',cursive;font-size:3.2rem}.paper p{color:#523b35;font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.65}.sign{font-family:'Great Vibes',cursive;text-align:right;font-size:2rem;color:#9a5960}
+.sea{background:linear-gradient(#102b47aa,#071b2b),url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=2000&q=85') center/cover;flex-direction:column}
+.activities{background:linear-gradient(#071b2bcc,#071b2bdd),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85') center/cover;flex-direction:column}
+.activity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;width:min(850px,100%);margin-top:25px}
+.activity{min-height:190px;border:1px solid #f5d58a66;border-radius:18px;padding:24px;background:#08182799;display:flex;flex-direction:column;justify-content:center;backdrop-filter:blur(5px)}
+.activity .emoji{font-size:2.6rem}.activity h3{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.7rem;margin:8px}
+.final{background:radial-gradient(ellipse,#4b243e,#081a2b 65%);flex-direction:column}
+.final-heart{font-size:clamp(5rem,18vw,11rem);animation:pulse 1.5s infinite;filter:drop-shadow(0 0 25px #ff6c9d)}
+@keyframes pulse{50%{transform:scale(1.13)}}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(2px 2px at 80% 70%,#fff,transparent),radial-gradient(1px 1px at 40% 80%,#fff,transparent);background-size:250px 220px;opacity:.55}
+@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.frame img{height:135px}.activity-grid{grid-template-columns:1fr}.frame{padding-bottom:30px}section{padding:60px 17px}}
+</style>
+</head>
+<body>
+<section class="hero" id="welcome">
+ <div class="hero-content">
+  <div class="eyebrow">A little world made just for us</div>
+  <h1 class="script">Welcome to Paradise</h1>
+  <div class="nameplate">Isha <span style="color:#ff6b91">❤️</span> Param</div>
+  <p>Far away from everything, there's a little island where it's always just you and me.</p>
+  <button class="btn" onclick="document.querySelector('#room').scrollIntoView()">Enter our island ✨</button>
+ </div><div class="scroll">SCROLL TO EXPLORE ↓</div>
+</section>
+<section class="room" id="room">
+ <div class="stars"></div><div class="room-note">
+  <div class="eyebrow">Our private little corner</div><h2>Our Beautiful Memories</h2>
+  <p>Every picture holds a moment. Every moment holds a little piece of my heart.</p>
+ </div>
+ <div class="gallery">
+  <div class="frame"><img src="photos/photo1.jpg" alt="Our memory 1" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>My favourite smile</span></div>
+  <div class="frame"><img src="photos/photo2.jpg" alt="Our memory 2" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80'"><span>Just us</span></div>
+  <div class="frame"><img src="photos/photo3.jpg" alt="Our memory 3" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>Sweet moments</span></div>
+  <div class="frame"><img src="photos/photo4.jpg" alt="Our memory 4" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80'"><span>Forever starts here</span></div>
+  <div class="frame"><img src="photos/photo5.jpg" alt="Our memory 5" onerror="this.src='https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=600&q=80'"><span>My safe place</span></div>
+  <div class="frame"><img src="photos/photo6.jpg" alt="Our memory 6" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>Little adventures</span></div>
+  <div class="frame"><img src="photos/photo7.jpg" alt="Our memory 7" onerror="this.src='https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=600&q=80'"><span>Always you</span></div>
+  <div class="frame"><img src="photos/photo8.jpg" alt="Our memory 8" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>My forever person</span></div>
+ </div>
+ <p class="room-note">A room full of photographs, but the best view will always be you. ❤️</p>
+</section>
+<section class="music">
+ <div class="eyebrow">A warm night under the stars</div><h2>Bonfire & Our Song</h2>
+ <div class="tv"><div class="tv-screen"><div style="font-size:2.5rem">🔥 🎶 🔥</div><div class="song">Our Favourite Song</div><div style="letter-spacing:.25em;font-size:.65rem">NOW PLAYING FOR ISHA & PARAM</div></div></div>
+ <audio controls loop><source src="music/our-song.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
+ <p>Press play and let this song become the soundtrack of our little island.</p>
+</section>
+<section class="letter">
+ <div class="paper">
+  <h2>My Dearest Isha,</h2>
+  <p>If I could create a world just for us, it would look a little like this island — peaceful, beautiful, and full of magic. But honestly, it wouldn't be special because of the ocean, the stars, or the lights. It would be special because you are there with me.</p>
+  <p>Your smile makes ordinary days feel beautiful, and your presence makes even silence feel comfortable. I may not always find the perfect words, but I hope you never doubt how precious you are to me.</p>
+  <p>I want to collect a lifetime of little moments with you: silly laughs, long conversations, unexpected adventures, warm hugs, and quiet evenings when we don't need anything more than each other.</p>
+  <p>So here's my little promise: wherever life takes us, I want to keep choosing you, caring for you, and making memories with you. This island is only a tiny imagination — my favourite place will always be beside you.</p>
+  <p class="sign">Always yours,<br>Param ❤️</p>
+ </div>
+</section>
+<section class="sea">
+ <div class="eyebrow">Just you, me & the endless blue</div><h2>Our Moonlight Cruise</h2>
+ <div style="font-size:clamp(5rem,18vw,10rem);filter:drop-shadow(0 12px 15px #0008)">🛥️</div>
+ <p>We sail across the sparkling sea, with the moon lighting our way and your hand resting in mine. No rush. No destination. Just us.</p>
+ <button class="btn" onclick="document.querySelector('#celebration').scrollIntoView()">Let's see the magic ✨</button>
+</section>
+<section class="activities" id="celebration">
+ <div class="stars"></div><div class="eyebrow">A night we'll never forget</div><h2>Our Island Night</h2>
+ <div class="activity-grid">
+  <div class="activity"><div class="emoji">🎆</div><h3>Fireworks</h3><p>The sky blooms in colours, and every sparkle reminds me of you.</p></div>
+  <div class="activity"><div class="emoji">🎡</div><h3>Ferris Wheel</h3><p>High above the island, holding hands and watching the world glow.</p></div>
+  <div class="activity"><div class="emoji">💃🏻🕺🏻</div><h3>Our Slow Dance</h3><p>Your favourite song, my arms around you, and the whole world fading away.</p></div>
+  <div class="activity"><div class="emoji">🤗</div><h3>The Warmest Hug</h3><p>One long hug that says everything words cannot.</p></div>
+ </div>
+</section>
+<section class="final">
+ <div class="stars"></div><div class="final-heart">❤️</div>
+ <h1 class="script">You are my favourite place.</h1>
+ <div class="nameplate">Isha ❤️ Param</div>
+ <p>In every lifetime, on every island, in every universe — I'd still look for you.</p>
+ <button class="btn ghost" onclick="window.scrollTo({top:0,behavior:'smooth'})">Experience it again ↻</button>
+ <div style="margin-top:45px;color:#d8bd9b;font-size:.72rem;letter-spacing:.15em">MADE WITH LOVE · JUST FOR ISHA</div>
+</section>
+</body>
+</html>
