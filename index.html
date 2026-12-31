@@ -1,116 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071b2b">
-<title>Isha ❤️ Param — Our Little Paradise</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08070d">
+<title>Isha × Param — A Love Story</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
-:root{--gold:#f5d58a;--cream:#fff6e8;--navy:#071b2b;--pink:#ff9db8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--cream);font-family:Montserrat, sans-serif;overflow-x:hidden}
-section{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;padding:70px 22px;text-align:center;overflow:hidden}
-h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500;margin:0 0 16px}h1{font-size:clamp(3.3rem,10vw,7.5rem)}h2{font-size:clamp(2.5rem,7vw,4.5rem);color:var(--gold)}
-p{line-height:1.8;max-width:720px;margin:12px auto;color:#f9eede}.script{font-family:'Great Vibes',cursive;color:var(--pink)}
-.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#f6d991,#b77d3c);color:#17202b;padding:14px 26px;border-radius:40px;font-weight:600;letter-spacing:.04em;cursor:pointer;margin:12px 6px;box-shadow:0 8px 30px #0005}
-.btn.ghost{background:#ffffff12;color:var(--cream);border-color:#ffffff70}
-.hero{background:linear-gradient(#03152255,#031522aa),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=85') center/cover}
-.hero:after,.room:before,.sea:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#061827bb,transparent 65%);pointer-events:none}
-.hero-content{position:relative;z-index:1}.eyebrow{letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
-.nameplate{display:inline-block;border:1px solid #f5d58a99;padding:14px 28px;margin:15px;border-radius:5px;background:#06182788;font-family:'Cormorant Garamond',serif;font-size:clamp(1.4rem,4vw,2rem)}
-.scroll{position:absolute;bottom:22px;left:0;right:0;font-size:.7rem;letter-spacing:.2em;color:#fff9}
-.room{background:radial-gradient(ellipse at 50% 15%,#795a55,#241d2c 58%,#081a28);flex-direction:column}
-.room:before{background:linear-gradient(90deg,#100c18aa,transparent 25%,transparent 75%,#100c18aa)}
-.gallery{position:relative;z-index:1;width:min(1050px,100%);display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:35px auto}
-.frame{background:#fff8ed;padding:9px 9px 34px;box-shadow:0 14px 28px #0008;transform:rotate(var(--tilt));transition:.3s;position:relative}
-.frame:nth-child(2n){--tilt:2deg}.frame:nth-child(2n+1){--tilt:-2deg}.frame:hover{transform:rotate(0) translateY(-7px) scale(1.03)}
-.frame img{width:100%;height:180px;object-fit:cover;display:block;background:#d9c7b0}.frame span{position:absolute;bottom:8px;left:0;right:0;color:#46352b;font-family:'Great Vibes',cursive;font-size:1.35rem}
-.room-note{position:relative;z-index:1}
-.music{background:linear-gradient(#071b2bd9,#071b2bdd),url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1800&q=80') center/cover;flex-direction:column}
-.tv{width:min(650px,95%);background:#111;border:12px solid #252525;border-radius:14px;padding:12px;box-shadow:0 0 55px #ffb45c55}
-.tv-screen{aspect-ratio:16/9;background:radial-gradient(circle,#523a2c,#100d16);display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid #555}
-.tv-screen .song{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,5vw,3rem);color:var(--gold)}
-audio{width:min(440px,90%);margin:22px auto;display:block}
-.letter{background:linear-gradient(135deg,#172c3b,#4a2d3d);flex-direction:column}
-.paper{background:#fff3dc;color:#4b3430;padding:clamp(25px,6vw,60px);width:min(760px,100%);box-shadow:0 18px 55px #0008;transform:rotate(-1deg);text-align:left;border:8px double #c49a60}
-.paper h2{color:#8b4e55;text-align:center;font-family:'Great Vibes',cursive;font-size:3.2rem}.paper p{color:#523b35;font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.65}.sign{font-family:'Great Vibes',cursive;text-align:right;font-size:2rem;color:#9a5960}
-.sea{background:linear-gradient(#102b47aa,#071b2b),url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=2000&q=85') center/cover;flex-direction:column}
-.activities{background:linear-gradient(#071b2bcc,#071b2bdd),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85') center/cover;flex-direction:column}
-.activity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;width:min(850px,100%);margin-top:25px}
-.activity{min-height:190px;border:1px solid #f5d58a66;border-radius:18px;padding:24px;background:#08182799;display:flex;flex-direction:column;justify-content:center;backdrop-filter:blur(5px)}
-.activity .emoji{font-size:2.6rem}.activity h3{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.7rem;margin:8px}
-.final{background:radial-gradient(ellipse,#4b243e,#081a2b 65%);flex-direction:column}
-.final-heart{font-size:clamp(5rem,18vw,11rem);animation:pulse 1.5s infinite;filter:drop-shadow(0 0 25px #ff6c9d)}
-@keyframes pulse{50%{transform:scale(1.13)}}
-.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 20%,#fff,transparent),radial-gradient(2px 2px at 80% 70%,#fff,transparent),radial-gradient(1px 1px at 40% 80%,#fff,transparent);background-size:250px 220px;opacity:.55}
-@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.frame img{height:135px}.activity-grid{grid-template-columns:1fr}.frame{padding-bottom:30px}section{padding:60px 17px}}
-</style>
-</head>
+:root{--gold:#e8c994;--white:#fff9f1;--pink:#f5a9b9;--black:#08070d}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y mandatory}body{margin:0;background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}section{height:100svh;min-height:620px;position:relative;display:grid;place-items:center;text-align:center;padding:8vh 8vw;overflow:hidden;scroll-snap-align:start;isolation:isolate}.bg{position:absolute;inset:-5%;z-index:-2;background-position:center;background-size:cover;animation:ken 22s ease-in-out infinite alternate;filter:saturate(.78)}section:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#07060a55,#07060a38 38%,#07060ad9)}@keyframes ken{to{transform:scale(1.12) translate3d(-1.5%,1%,0)}}.hero .bg{background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2200&q=90')}.memories .bg{background-image:url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=2200&q=90')}.night .bg{background-image:url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=2200&q=90')}.ocean .bg{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=90')}.ending .bg{background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=90')}.eyebrow{font-size:.65rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}.script{font-family:'Great Vibes',cursive;color:var(--pink);font-weight:400}.hero h1{font:300 clamp(3.8rem,11vw,9rem)/.9 'Cormorant Garamond',serif;letter-spacing:-.045em;margin:0}.hero h1 em{font-family:'Great Vibes';font-style:normal;color:var(--pink);font-size:1.15em}.names{margin:32px auto 0;color:var(--gold);letter-spacing:.28em;font-size:.75rem;text-transform:uppercase}.sub{max-width:600px;margin:25px auto 0;font:300 clamp(1rem,2vw,1.3rem)/1.7 'Cormorant Garamond',serif;color:#fff4e9}.hint{position:absolute;bottom:28px;left:0;right:0;font-size:.58rem;letter-spacing:.3em;color:#ffffffa8}.hint span{display:block;font-size:1.1rem;margin-top:9px;animation:down 1.5s infinite}@keyframes down{50%{transform:translateY(6px)}}.content{width:min(1000px,100%);position:relative;z-index:2}.headline{font:300 clamp(3rem,8vw,6.7rem)/.92 'Cormorant Garamond',serif;margin:0 0 22px}.headline .script{font-size:1.08em}.copy{max-width:620px;margin:0 auto;font:300 clamp(1.05rem,2.3vw,1.45rem)/1.65 'Cormorant Garamond',serif;color:#f6e9dc}.reveal{opacity:0;transform:translateY(35px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}.seen .reveal{opacity:1;transform:none}.seen .d2{transition-delay:.2s}.seen .d3{transition-delay:.4s}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:32px auto 0}.photo{position:relative;height:clamp(120px,22vh,220px);overflow:hidden;border:1px solid #fff5;background:#17131b;box-shadow:0 12px 35px #0008}.photo img{width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:transform 1s,filter 1s}.photo:hover img{transform:scale(1.08);filter:brightness(1)}.photo:after{content:attr(data-caption);position:absolute;bottom:0;left:0;right:0;padding:22px 7px 9px;background:linear-gradient(transparent,#000b);font:1.2rem 'Great Vibes';color:white}.musicbox{margin:35px auto 0;padding:20px 25px;width:min(440px,100%);border:1px solid #e8c99477;background:#08070d88;backdrop-filter:blur(12px)}audio{width:100%;height:38px;accent-color:var(--gold)}.disc{width:100px;height:100px;border-radius:50%;margin:0 auto 18px;background:radial-gradient(circle,#e8c994 0 5%,#17131b 6% 15%,#333 16% 17%,#090909 18% 100%);border:5px solid #242027;box-shadow:0 0 35px #e8c99444;animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.letter{max-width:720px;margin:auto;padding:clamp(25px,5vw,55px);background:#f5ead7;color:#3d2c2c;box-shadow:0 20px 70px #0009;transform:rotate(-1deg);border:1px solid #d3b98f}.letter h2{font:3.3rem 'Great Vibes';color:#985a65;margin:0 0 18px}.letter p{font:1.22rem/1.65 'Cormorant Garamond',serif;text-align:left;color:#4d3a36}.signature{text-align:right!important;font:2.1rem 'Great Vibes'!important;color:#985a65!important}.last h2{font:300 clamp(3.5rem,10vw,8rem)/.95 'Cormorant Garamond';margin:0}.last h2 span{font-family:'Great Vibes';color:var(--pink)}.heart{font-size:clamp(4rem,12vw,8rem);filter:drop-shadow(0 0 30px #ff799d);animation:beat 1.5s infinite;margin-bottom:20px}@keyframes beat{50%{transform:scale(1.12)}}.progress{position:fixed;z-index:30;top:0;left:0;height:2px;background:var(--gold);width:0;box-shadow:0 0 12px var(--gold)}.counter{position:fixed;z-index:30;right:24px;top:25px;font-size:.6rem;letter-spacing:.2em;color:#fff9}.sound{position:fixed;z-index:30;left:22px;top:18px;border:1px solid #ffffff55;border-radius:30px;background:#08070d77;color:#fff;padding:10px 14px;font-size:.62rem;letter-spacing:.15em;cursor:pointer;backdrop-filter:blur(8px)}.sound i{color:var(--gold);font-style:normal}@media(max-width:650px){section{min-height:570px;padding:8vh 7vw}.gallery{grid-template-columns:repeat(2,1fr);gap:9px;margin-top:24px}.photo{height:16vh;min-height:105px}.eyebrow{letter-spacing:.28em}.counter{right:14px;top:20px}.sound{left:12px;top:12px}.letter p{font-size:1.1rem}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style></head>
 <body>
-<section class="hero" id="welcome">
- <div class="hero-content">
-  <div class="eyebrow">A little world made just for us</div>
-  <h1 class="script">Welcome to Paradise</h1>
-  <div class="nameplate">Isha <span style="color:#ff6b91">❤️</span> Param</div>
-  <p>Far away from everything, there's a little island where it's always just you and me.</p>
-  <button class="btn" onclick="document.querySelector('#room').scrollIntoView()">Enter our island ✨</button>
- </div><div class="scroll">SCROLL TO EXPLORE ↓</div>
-</section>
-<section class="room" id="room">
- <div class="stars"></div><div class="room-note">
-  <div class="eyebrow">Our private little corner</div><h2>Our Beautiful Memories</h2>
-  <p>Every picture holds a moment. Every moment holds a little piece of my heart.</p>
- </div>
- <div class="gallery">
-  <div class="frame"><img src="photos/photo1.jpg" alt="Our memory 1" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>My favourite smile</span></div>
-  <div class="frame"><img src="photos/photo2.jpg" alt="Our memory 2" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80'"><span>Just us</span></div>
-  <div class="frame"><img src="photos/photo3.jpg" alt="Our memory 3" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>Sweet moments</span></div>
-  <div class="frame"><img src="photos/photo4.jpg" alt="Our memory 4" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80'"><span>Forever starts here</span></div>
-  <div class="frame"><img src="photos/photo5.jpg" alt="Our memory 5" onerror="this.src='https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=600&q=80'"><span>My safe place</span></div>
-  <div class="frame"><img src="photos/photo6.jpg" alt="Our memory 6" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>Little adventures</span></div>
-  <div class="frame"><img src="photos/photo7.jpg" alt="Our memory 7" onerror="this.src='https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=600&q=80'"><span>Always you</span></div>
-  <div class="frame"><img src="photos/photo8.jpg" alt="Our memory 8" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80'"><span>My forever person</span></div>
- </div>
- <p class="room-note">A room full of photographs, but the best view will always be you. ❤️</p>
-</section>
-<section class="music">
- <div class="eyebrow">A warm night under the stars</div><h2>Bonfire & Our Song</h2>
- <div class="tv"><div class="tv-screen"><div style="font-size:2.5rem">🔥 🎶 🔥</div><div class="song">Our Favourite Song</div><div style="letter-spacing:.25em;font-size:.65rem">NOW PLAYING FOR ISHA & PARAM</div></div></div>
- <audio controls loop><source src="music/our-song.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
- <p>Press play and let this song become the soundtrack of our little island.</p>
-</section>
-<section class="letter">
- <div class="paper">
-  <h2>My Dearest Isha,</h2>
-  <p>If I could create a world just for us, it would look a little like this island — peaceful, beautiful, and full of magic. But honestly, it wouldn't be special because of the ocean, the stars, or the lights. It would be special because you are there with me.</p>
-  <p>Your smile makes ordinary days feel beautiful, and your presence makes even silence feel comfortable. I may not always find the perfect words, but I hope you never doubt how precious you are to me.</p>
-  <p>I want to collect a lifetime of little moments with you: silly laughs, long conversations, unexpected adventures, warm hugs, and quiet evenings when we don't need anything more than each other.</p>
-  <p>So here's my little promise: wherever life takes us, I want to keep choosing you, caring for you, and making memories with you. This island is only a tiny imagination — my favourite place will always be beside you.</p>
-  <p class="sign">Always yours,<br>Param ❤️</p>
- </div>
-</section>
-<section class="sea">
- <div class="eyebrow">Just you, me & the endless blue</div><h2>Our Moonlight Cruise</h2>
- <div style="font-size:clamp(5rem,18vw,10rem);filter:drop-shadow(0 12px 15px #0008)">🛥️</div>
- <p>We sail across the sparkling sea, with the moon lighting our way and your hand resting in mine. No rush. No destination. Just us.</p>
- <button class="btn" onclick="document.querySelector('#celebration').scrollIntoView()">Let's see the magic ✨</button>
-</section>
-<section class="activities" id="celebration">
- <div class="stars"></div><div class="eyebrow">A night we'll never forget</div><h2>Our Island Night</h2>
- <div class="activity-grid">
-  <div class="activity"><div class="emoji">🎆</div><h3>Fireworks</h3><p>The sky blooms in colours, and every sparkle reminds me of you.</p></div>
-  <div class="activity"><div class="emoji">🎡</div><h3>Ferris Wheel</h3><p>High above the island, holding hands and watching the world glow.</p></div>
-  <div class="activity"><div class="emoji">💃🏻🕺🏻</div><h3>Our Slow Dance</h3><p>Your favourite song, my arms around you, and the whole world fading away.</p></div>
-  <div class="activity"><div class="emoji">🤗</div><h3>The Warmest Hug</h3><p>One long hug that says everything words cannot.</p></div>
- </div>
-</section>
-<section class="final">
- <div class="stars"></div><div class="final-heart">❤️</div>
- <h1 class="script">You are my favourite place.</h1>
- <div class="nameplate">Isha ❤️ Param</div>
- <p>In every lifetime, on every island, in every universe — I'd still look for you.</p>
- <button class="btn ghost" onclick="window.scrollTo({top:0,behavior:'smooth'})">Experience it again ↻</button>
- <div style="margin-top:45px;color:#d8bd9b;font-size:.72rem;letter-spacing:.15em">MADE WITH LOVE · JUST FOR ISHA</div>
-</section>
-</body>
-</html>
+<div class="progress" id="progress"></div><div class="counter" id="counter">01 / 06</div>
+<button class="sound" id="sound" type="button">♫ <i>SOUND OFF</i></button>
+<audio id="song" loop><source src="music/our-song.mp3" type="audio/mpeg"></audio>
+<section class="hero"><div class="bg"></div><div class="content"><div class="eyebrow reveal">A little film · made from my heart</div><h1 class="reveal d2">Somewhere<br>between <em>dreams</em><br>and forever.</h1><div class="names reveal d3">ISHA &nbsp; ✦ &nbsp; PARAM</div><p class="sub reveal d3">If our love were a movie, this would be my favourite scene.</p></div><div class="hint">THE STORY BEGINS<span>↓</span></div></section>
+<section class="memories"><div class="bg"></div><div class="content"><div class="eyebrow reveal">Scene 01 · little moments, endless love</div><h2 class="headline reveal d2">My favourite<br><span class="script">kind of forever.</span></h2><p class="copy reveal d3">Eight little windows into our world. And somehow, every time I look at you, I find a new favourite moment.</p><div class="gallery reveal d3">
+<div class="photo" data-caption="That smile of yours"><img src="photos/photo1.jpg" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="Just us"><img src="photos/photo2.jpg" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="Little adventures"><img src="photos/photo3.jpg" onerror="this.src='https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="My safe place"><img src="photos/photo4.jpg" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="A thousand laughs"><img src="photos/photo5.jpg" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="You, always"><img src="photos/photo6.jpg" onerror="this.src='https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="My favourite person"><img src="photos/photo7.jpg" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div>
+<div class="photo" data-caption="To be continued…"><img src="photos/photo8.jpg" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=85'" alt="Our memory"></div></div></div><div class="hint">NEXT SCENE<span>↓</span></div></section>
+<section class="night"><div class="bg"></div><div class="content"><div class="eyebrow reveal">Scene 02 · press play, close your eyes</div><h2 class="headline reveal d2">Our song.<br><span class="script">Our little universe.</span></h2><p class="copy reveal d3">Some songs are just music. And some songs feel like you.</p><div class="musicbox reveal d3"><div class="disc"></div><div style="letter-spacing:.2em;font-size:.65rem;color:var(--gold);margin-bottom:12px">A SOUNDTRACK FOR ISHA & PARAM</div><audio controls id="player"><source src="music/our-song.mp3" type="audio/mpeg">Add our-song.mp3 to the music folder.</audio></div></div><div class="hint">LET THE MOMENT PLAY<span>↓</span></div></section>
+<section class="ocean"><div class="bg"></div><div class="content"><div class="eyebrow reveal">Scene 03 · a promise under the stars</div><div class="letter reveal d2"><h2>My dearest Isha,</h2><p>If I could pause time, I would save the little moments with you — your smile, our silly conversations, the comfortable silences, and every laugh that makes an ordinary day unforgettable.</p><p>I don't know exactly what every tomorrow will look like. But I know I want to meet it with you. More memories, more adventures, more reasons to smile, and a love that keeps choosing each other.</p><p>In this big world, you feel like home. And that's my favourite kind of magic.</p><p class="signature">Always yours,<br>Param ❤️</p></div></div><div class="hint">ONE MORE SCENE<span>↓</span></div></section>
+<section class="ending"><div class="bg"></div><div class="content last"><div class="eyebrow reveal">Final scene · but never the end</div><div class="heart reveal d2">♥</div><h2 class="reveal d2">My favourite place<br>is <span>beside you.</span></h2><div class="names reveal d3">ISHA ✦ PARAM</div><p class="sub reveal d3">New year. New memories. Same person I want beside me in every chapter.</p><p class="reveal d3" style="margin-top:45px;font-size:.58rem;letter-spacing:.3em;color:#e8c994">MADE WITH LOVE · JUST FOR ISHA</p></div></section>
+<script>
+const scenes=[...document.querySelectorAll('section')],progress=document.getElementById('progress'),counter=document.getElementById('counter');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');counter.textContent=String(scenes.indexOf(e.target)+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0')}}),{threshold:.48});scenes.forEach(s=>observer.observe(s));function update(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'}addEventListener('scroll',update,{passive:true});update();
+const song=document.getElementById('song'),sound=document.getElementById('sound');sound.addEventListener('click',async()=>{if(song.paused){try{await song.play();sound.innerHTML='♫ <i>SOUND ON</i>'}catch(e){sound.innerHTML='♫ <i>ADD YOUR SONG</i>'}}else{song.pause();sound.innerHTML='♫ <i>SOUND OFF</i>'}});document.getElementById('player').addEventListener('play',()=>{sound.innerHTML='♫ <i>SOUND ON</i>'});
+</script></body></html>
