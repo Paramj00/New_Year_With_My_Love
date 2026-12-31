@@ -447,6 +447,29 @@
  .scene{padding-top:96px!important}
 }
 
+
+/* Playback toolbar: fixed at top-right on every scene */
+.app > .controls{
+ position:fixed!important;top:48px!important;right:18px!important;
+ bottom:auto!important;left:auto!important;transform:none!important;
+ z-index:30!important;display:flex!important;align-items:center!important;
+ justify-content:flex-end!important;gap:8px!important;
+ width:max-content!important;max-width:calc(100vw - 24px)!important;
+ padding:7px 9px!important;border:1px solid #f7cde755!important;
+ border-radius:32px!important;background:rgba(8,8,30,.88)!important;
+ box-shadow:0 8px 28px #0007!important;backdrop-filter:blur(14px)!important;
+}
+.app > .controls .ctrl{
+ flex:0 0 auto!important;white-space:nowrap!important;
+ padding:9px 14px!important;font-size:12px!important;
+}
+@media(max-width:600px){
+ .app > .controls{top:44px!important;right:8px!important;left:8px!important;
+  width:auto!important;max-width:none!important;justify-content:center!important;
+  gap:5px!important;padding:5px!important}
+ .app > .controls .ctrl{padding:8px 10px!important;font-size:10px!important}
+}
+
 </style></head><body><main class="app"><div class="sky"><div class="stars"></div></div><div class="ocean"></div><div class="palms">🌴</div><div class="palms right">🌴</div><div class="progress" id="progress"></div><header class="hud"><div class="brand">✦ PARAM & ISHA · LOVE ISLAND</div><div class="count" id="count">01 / 08</div></header>
 <section class="scene active"><div class="content"><div class="kicker">A private island, made for two</div><h1 class="headline">Welcome to<br><span class="script">Our Love Island</span></h1><div class="gate"><div class="welcome">Tonight's most beautiful destination</div><div class="coupleNames">Param <span class="gold">♡</span> Isha</div></div><div class="path"></div><p class="sub">Jahan har raasta tum tak aata hai… aur har pal ek nayi yaad ban jaata hai.</p><div class="duo"><div class="person boy"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div><div class="heart">♥</div><div class="person girl"><div class="head"><div class="hair"></div><div class="eyes">●　●</div><div class="smile"></div></div><div class="body"></div></div></div></div></section>
 <section class="scene"><div class="content"><div class="kicker">Stop 01 · our favourite memory</div><h2 class="headline">A little gallery<br><span class="script">full of us</span></h2><div class="photo-gallery"><figure class="photo-card main-photo"><img src="./photo01.jpg" alt="Param and Isha together"><figcaption>My favourite picture is us ♡</figcaption></figure><figure class="photo-card"><img src="./photo02.jpg" alt="A special memory"><figcaption>Our little moments</figcaption></figure><figure class="photo-card"><img src="./photo03.jpg" alt="A lovely memory"><figcaption>Always you</figcaption></figure><figure class="photo-card"><img src="./photo04.jpg" alt="A happy memory"><figcaption>My happy place</figcaption></figure><figure class="photo-card"><img src="./photo05.png" alt="A precious memory"><figcaption>Just us</figcaption></figure><figure class="photo-card"><img src="./photo06.jpg" alt="A beautiful memory"><figcaption>My favourite person</figcaption></figure><figure class="photo-card"><img src="./photo07.jpg" alt="A sweet memory"><figcaption>Every moment</figcaption></figure><figure class="photo-card"><img src="./photo08.jpg" alt="A memory together"><figcaption>With you</figcaption></figure><figure class="photo-card"><img src="./photo09.jpg" alt="A happy moment"><figcaption>Always smiling</figcaption></figure><figure class="photo-card"><img src="./photo10.jpg" alt="Our memory"><figcaption>Forever ♡</figcaption></figure></div><p class="sub">Kuch tasveerein sirf photos nahi hoti… woh dil ke sabse pyaare pal sambhaal kar rakhti hain.</p></div></section>
